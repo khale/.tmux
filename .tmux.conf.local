@@ -437,6 +437,9 @@ bind | split-window -h
 # leave Ctrl-L to the shell and Neovim (Oh my tmux! also clears the scrollback)
 unbind -n C-l
 
+# jump to a project with sesh: Ctrl-Q then S (K and L already resize panes)
+bind S display-popup -h 90% -w 50% -E "sesh picker"
+
 
 # -- tpm -----------------------------------------------------------------------
 
